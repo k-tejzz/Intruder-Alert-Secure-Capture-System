@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">project_sec</string>
+    <string name="intruder_count_default">0 Intruders detected</string>
+    <string name="no_intruders">No intruders detected</string>
+    <string name="status_active">ACTIVE</string>
+    <string name="status_inactive">INACTIVE</string>
+</resources>

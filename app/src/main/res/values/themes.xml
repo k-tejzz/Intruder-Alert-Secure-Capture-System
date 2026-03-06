@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Project_sec" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">#000000</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">#000000</item>
+
+    </style>
+
+</resources>

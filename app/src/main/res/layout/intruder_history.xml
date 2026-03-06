@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B0F1A">
+
+
+    <!-- TOP APP BAR -->
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#212121"
+        app:title="Intruder History"
+        app:titleTextColor="#FFFFFF"
+        app:titleCentered="true"/>
+
+
+    <!-- Intruder count -->
+
+    <TextView
+        android:id="@+id/intruderCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0 Intruders detected"
+        android:textSize="14sp"
+        android:textColor="#B0BEC5"
+        android:padding="16dp"/>
+
+
+    <!-- SCROLL AREA -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <!-- Empty state -->
+
+            <TextView
+                android:id="@+id/emptyView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No intruders detected"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_marginTop="60dp"
+                android:visibility="gone"
+                android:textSize="16sp"
+                android:textColor="#777777"
+                android:padding="24dp"/>
+
+
+            <!-- Gallery grid -->
+
+            <GridLayout
+                android:id="@+id/gridLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:useDefaultMargins="true"
+                android:padding="8dp"/>
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</LinearLayout>
